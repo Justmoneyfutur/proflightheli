@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proflight Helicopters Safari | Luxury Aviation in East Africa</title>
+  <meta name="description" content="Bespoke helicopter safaris, private charters, and luxury lodge transfers across Kenya and East Africa." />
+
+  <!-- Minimal, fast-loading Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       Design Tokens & Base Reset (Zero Heavy Frameworks)
+       ========================================================================== */
+    :root {
+      --color-obsidian: #1A1C1A;
+      --color-obsidian-soft: #262926;
+      --color-ivory: #FAF9F6;
+      --color-sand: #E6DFD3;
+      --color-sand-light: #F2EEE7;
+      --color-gold: #B8860B;
+      --color-gold-muted: #C5A059;
+      --color-text-muted: #5A5C57;
+      --color-border: rgba(26, 28, 26, 0.1);
+      --color-border-light: rgba(250, 249, 246, 0.15);
+
+      --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-soft: 0 12px 32px rgba(26, 28, 26, 0.06);
+      --shadow-hover: 0 20px 44px rgba(26, 28, 26, 0.1);
+      --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--color-ivory);
+      color: var(--color-obsidian);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      padding: 5.5rem 0;
+    }
+
+    .section-sand {
+      background-color: var(--color-sand-light);
+    }
+
+    .section-dark {
+      background-color: var(--color-obsidian);
+      color: var(--color-ivory);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 0.9rem;
+    }
+
+    .section-header {
+      max-width: 660px;
+      margin-bottom: 3.5rem;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
+      margin-bottom: 1rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.02rem;
+      color: var(--color-text-muted);
+      font-weight: 300;
+    }
+
+    .section-dark .section-subtitle {
+      color: rgba(250, 249, 246, 0.72);
+    }
+
+    /* ==========================================================================
+       Buttons
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.75rem;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--color-obsidian);
+      color: var(--color-ivory);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-gold);
+      color: var(--color-ivory);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background-color: var(--color-gold-muted);
+      color: var(--color-obsidian);
+    }
+
+    .btn-gold:hover {
+      background-color: var(--color-gold);
+      color: var(--color-ivory);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--color-obsidian);
+      color: var(--color-obsidian);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--color-obsidian);
+      color: var(--color-ivory);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      border-color: rgba(250, 249, 246, 0.4);
+      color: var(--color-ivory);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--color-gold-muted);
+      color: var(--color-gold-muted);
+    }
+
+    /* ==========================================================================
+       Media / Photos
+       ========================================================================== */
+    .media-img {
+      width: 100%;
+      border-radius: var(--radius-md);
+      object-fit: cover;
+      background-color: var(--color-sand);
+    }
+
+    .ratio-card { aspect-ratio: 4 / 3; }
+    .ratio-fleet { aspect-ratio: 16 / 10; }
+    .ratio-wide { aspect-ratio: 16 / 9; }
+
+    /* ==========================================================================
+       1. Sticky Navigation Bar
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+      transition: box-shadow var(--transition);
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 8px 24px rgba(26, 28, 26, 0.05);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: var(--color-obsidian);
+      color: var(--color-gold-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text span {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-top: -2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-obsidian);
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--color-gold);
+      transition: width var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.4rem;
+      color: var(--color-obsidian);
+    }
+
+    /* Mobile Drawer */
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background-color: var(--color-ivory);
+      border-bottom: 1px solid var(--color-border);
+      padding: 1.25rem 1.5rem 1.75rem;
+      gap: 1rem;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid rgba(26, 28, 26, 0.06);
+    }
+
+    /* ==========================================================================
+       2. Hero Section (Full-Bleed Video Background)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: min(88vh, 760px);
+      display: flex;
+      align-items: center;
+      padding: 5.5rem 0;
+      overflow: hidden;
+      background-color: var(--color-obsidian);
+      color: var(--color-ivory);
+    }
+
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(20, 22, 20, 0.84) 0%,
+        rgba(20, 22, 20, 0.58) 55%,
+        rgba(20, 22, 20, 0.35) 100%
+      );
+      z-index: 1;
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      max-width: 660px;
+    }
+
+    .hero .hero-title {
+      font-size: clamp(2.5rem, 5vw, 4.2rem);
+      margin-bottom: 1.25rem;
+      color: var(--color-ivory);
+    }
+
+    .hero .hero-title em {
+      font-style: italic;
+      color: var(--color-gold-muted);
+    }
+
+    .hero .hero-subtitle {
+      font-size: 1.08rem;
+      color: rgba(250, 249, 246, 0.85);
+      font-weight: 300;
+      max-width: 560px;
+      margin-bottom: 2.25rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero .btn-outline {
+      border-color: rgba(250, 249, 246, 0.55);
+      color: var(--color-ivory);
+    }
+
+    .hero .btn-outline:hover {
+      background-color: var(--color-ivory);
+      color: var(--color-obsidian);
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 2.25rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--color-border-light);
+    }
+
+    .hero-meta-item strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--color-ivory);
+    }
+
+    .hero-meta-item span {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(250, 249, 246, 0.72);
+    }
+
+    .video-toggle {
+      position: absolute;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      z-index: 3;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-ivory);
+      background: rgba(26, 28, 26, 0.65);
+      border: 1px solid rgba(250, 249, 246, 0.3);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .video-toggle:hover {
+      border-color: var(--color-gold-muted);
+      color: var(--color-gold-muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-video {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       3. About / Why Fly With Us (3-Column Highlights)
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .pillar-card {
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 2.25rem 2rem;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .pillar-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: var(--radius-sm);
+      background-color: var(--color-sand-light);
+      color: var(--color-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.35rem;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.94rem;
+      color: var(--color-text-muted);
+      font-weight: 300;
+    }
+
+    /* ==========================================================================
+       4. Signature Helicopter Safaris
+       ========================================================================== */
+    .safaris-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.25rem;
+    }
+
+    .safari-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .safari-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .safari-media {
+      padding: 1rem 1rem 0;
+    }
+
+    .safari-body {
+      padding: 1.75rem 1.75rem 2rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .safari-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 0.65rem;
+    }
+
+    .safari-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .safari-card p {
+      font-size: 0.93rem;
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+      flex: 1;
+    }
+
+    .safari-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--color-border);
+      gap: 1rem;
+    }
+
+    .safari-route {
+      font-size: 0.78rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ==========================================================================
+       5. Private Charters & Transfers
+       ========================================================================== */
+    .charters-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .charter-list {
+      display: grid;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .charter-item {
+      padding: 1.35rem 1.5rem;
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-md);
+      background-color: var(--color-obsidian-soft);
+      transition: border-color var(--transition);
+    }
+
+    .charter-item:hover {
+      border-color: var(--color-gold-muted);
+    }
+
+    .charter-item h4 {
+      font-size: 1.15rem;
+      color: var(--color-gold-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .charter-item p {
+      font-size: 0.9rem;
+      color: rgba(250, 249, 246, 0.75);
+      font-weight: 300;
+    }
+
+    /* ==========================================================================
+       Quality Services Section
+       ========================================================================== */
+    .quality-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 2.75rem;
+      flex-wrap: wrap;
+    }
+
+    .quality-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .quality-card {
+      display: flex;
+      flex-direction: column;
+      background-color: #FFFFFF;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .quality-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .quality-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background-color: var(--color-sand);
+    }
+
+    .quality-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .quality-body h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .quality-body p {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+      font-weight: 300;
+      margin-bottom: 1.25rem;
+      flex: 1;
+    }
+
+    .quality-link {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 0;
+      text-align: left;
+      transition: color var(--transition);
+    }
+
+    .quality-link:hover {
+      color: var(--color-obsidian);
+    }
+
+    /* ==========================================================================
+       6. Our Fleet
+       ========================================================================== */
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.5rem;
+    }
+
+    .fleet-card {
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transition: box-shadow var(--transition);
+    }
+
+    .fleet-card:hover {
+      box-shadow: var(--shadow-soft);
+    }
+
+    .fleet-info {
+      padding: 1.5rem 0.5rem 0.5rem;
+    }
+
+    .fleet-info h3 {
+      font-size: 1.6rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .fleet-info > p {
+      font-size: 0.92rem;
+      color: var(--color-text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .specs-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      padding: 1.15rem 0;
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      margin-bottom: 1.5rem;
+    }
+
+    .spec-item span {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .spec-item strong {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      color: var(--color-obsidian);
+    }
+
+    /* ==========================================================================
+       7. Booking / Inquiry Form & Contact Section
+       ========================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .contact-block {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .contact-block-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: var(--color-sand-light);
+      color: var(--color-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-block h4 {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-block p {
+      font-size: 0.95rem;
+      color: var(--color-obsidian);
+    }
+
+    .contact-link {
+      color: var(--color-obsidian);
+      transition: color var(--transition);
+      border-bottom: 1px solid transparent;
+    }
+
+    .contact-link:hover {
+      color: var(--color-gold);
+      border-bottom-color: var(--color-gold);
+    }
+
+    .form-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-obsidian);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.82rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      color: var(--color-obsidian);
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--color-gold);
+      box-shadow: 0 0 0 3px rgba(184, 134, 11, 0.12);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .form-status {
+      display: none;
+      margin-top: 1.25rem;
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-sm);
+      background-color: #EEF5EC;
+      border: 1px solid #C5DDC0;
+      color: #264D21;
+      font-size: 0.9rem;
+    }
+
+    .form-status.visible {
+      display: block;
+    }
+
+    /* ==========================================================================
+       8. Minimal Footer
+       ========================================================================== */
+    .footer {
+      background-color: var(--color-obsidian);
+      color: rgba(250, 249, 246, 0.75);
+      padding: 3.5rem 0 2.25rem;
+      border-top: 1px solid var(--color-border-light);
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--color-border-light);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.75rem;
+      list-style: none;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .footer-links a:hover {
+      color: var(--color-gold-muted);
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 0.85rem;
+    }
+
+    .social-pill {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--color-border-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      transition: all var(--transition);
+    }
+
+    .social-pill:hover {
+      border-color: var(--color-gold-muted);
+      color: var(--color-gold-muted);
+    }
+
+    .footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: rgba(250, 249, 246, 0.5);
+    }
+
+    /* ==========================================================================
+       Floating WhatsApp Button
+       ========================================================================== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: #25D366;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.35);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-3px) scale(1.05);
+      background-color: #20BA5A;
+      box-shadow: 0 14px 32px rgba(37, 211, 102, 0.45);
+    }
+
+    .whatsapp-float svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+
+    /* ==========================================================================
+       Subtle Scroll Fade-In Animations
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       Responsive Breakpoints
+       ========================================================================== */
+    @media (max-width: 980px) {
+      .charters-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2.75rem;
+      }
+
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .quality-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .safaris-grid,
+      .fleet-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .nav-actions .btn {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .section {
+        padding: 4rem 0;
+      }
+
+      .quality-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-card {
+        padding: 1.75rem 1.35rem;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-meta {
+        gap: 1.5rem;
+      }
+
+      .whatsapp-float {
+        bottom: 18px;
+        right: 18px;
+        width: 52px;
+        height: 52px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. Sticky Navigation Bar
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Proflight Helicopters Safari Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12h20M12 2v6M7 6h10M10 18l-2 3M14 18l2 3M6 12c0 3.3 2.7 6 6 6s6-2.7 6-6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          Proflight
+          <span>Helicopters Safari</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#safaris">Safaris</a></li>
+          <li><a href="#charters">Charters</a></li>
+          <li><a href="#quality">Services</a></li>
+          <li><a href="#fleet">Fleet</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary">Book a Flight</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#safaris">Safaris</a>
+      <a href="#charters">Charters</a>
+      <a href="#quality">Services</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-primary" style="margin-top: 0.5rem;">Book a Flight</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         2. Hero Section (Full-Bleed Video Background)
+         ====================================================================== -->
+    <section class="hero" id="home">
+      <video
+        class="hero-video"
+        id="heroVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="images/hero.jpg"
+      >
+        <source src="videos/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Kenya • East Africa Aviation</span>
+          <h1 class="hero-title">Discover East Africa <em>From Above</em></h1>
+          <p class="hero-subtitle">
+            Private helicopter safaris, bespoke wilderness expeditions, and seamless lodge transfers across the Great Rift Valley, Mount Kenya, and the Maasai Mara.
+          </p>
+          <div class="hero-ctas">
+            <a href="#safaris" class="btn btn-gold">Explore Safaris</a>
+            <a href="#contact" class="btn btn-outline">Request Charter</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>100%</strong>
+              <span>Bespoke Routes</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>Wilson Hub</strong>
+              <span>Nairobi Base</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>24 / 7</strong>
+              <span>Dispatch Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="video-toggle" id="videoToggle" aria-pressed="false">
+        Pause Video
+      </button>
+    </section>
+
+    <!-- ======================================================================
+         3. About / Why Fly With Us
+         ====================================================================== -->
+    <section class="section section-sand" id="about">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">The Proflight Standard</span>
+          <h2 class="section-title">Unmatched Freedom in the Skies</h2>
+          <p class="section-subtitle">
+            We trade rigid schedules and crowded airstrips for direct access to East Africa’s most remote valleys, alpine peaks, and private conservancies.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Safety First</h3>
+            <p>Operated under strict KCAA aviation standards with rigorous maintenance schedules, satellite flight tracking, and modern twin- and single-engine rotorcraft.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+            </div>
+            <h3>Bespoke Itineraries</h3>
+            <p>Every departure is tailored around your pace—from sunrise crater landings and champagne bush breakfasts to multi-day northern frontier expeditions.</p>
+          </div>
+
+          <div class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Experienced Bush Pilots</h3>
+            <p>Our captains bring thousands of mountain and bush flying hours across Kenya, combining technical precision with intimate knowledge of local wildlife corridors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. Signature Helicopter Safaris
+         ====================================================================== -->
+    <section class="section" id="safaris">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Curated Journeys</span>
+          <h2 class="section-title">Signature Helicopter Safaris</h2>
+          <p class="section-subtitle">
+            Each flight can depart directly from Wilson Airport or your private lodge helipad. Select an itinerary below to inquire and customize your route.
+          </p>
+        </div>
+
+        <div class="safaris-grid">
+          <!-- Safari 1 -->
+          <article class="safari-card reveal">
+            <div class="safari-media">
+              <img
+                src="images/rift-valley.jpg"
+                alt="Great Rift Valley and Soda Lakes aerial view"
+                loading="lazy"
+                class="media-img ratio-card"
+              />
+            </div>
+            <div class="safari-body">
+              <div class="safari-meta">
+                <span>Half Day / Full Day</span>
+                <span>Approx. 2.5 – 4 hrs</span>
+              </div>
+              <h3>Great Rift Valley & Lakes</h3>
+              <p>Soar along the dramatic escarpment over soda lakes streaked with flamingos, volcanic calderas, and the geothermal plains of Lake Magadi, Naivasha, and Bogoria.</p>
+              <div class="safari-footer">
+                <span class="safari-route">Wilson • Escarpment • Soda Lakes</span>
+                <button type="button" class="btn btn-outline" onclick="selectService('Great Rift Valley & Lakes Safari')">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Safari 2 -->
+          <article class="safari-card reveal">
+            <div class="safari-media">
+              <img
+                src="images/mount-kenya.jpg"
+                alt="Mount Kenya alpine peaks aerial view"
+                loading="lazy"
+                class="media-img ratio-card"
+              />
+            </div>
+            <div class="safari-body">
+              <div class="safari-meta">
+                <span>Scenic Excursion</span>
+                <span>Approx. 2 – 3 hrs</span>
+              </div>
+              <h3>Mount Kenya Scenic</h3>
+              <p>Ascend past ancient cedar forests into the jagged glacial peaks of Kenya’s highest mountain, with an optional high-altitude stop by remote tarns for trout fishing or breakfast.</p>
+              <div class="safari-footer">
+                <span class="safari-route">Nanyuki • Glacial Peaks • Tarns</span>
+                <button type="button" class="btn btn-outline" onclick="selectService('Mount Kenya Scenic Safari')">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Safari 3 -->
+          <article class="safari-card reveal">
+            <div class="safari-media">
+              <img
+                src="images/maasai-mara.jpg"
+                alt="Maasai Mara plains aerial view"
+                loading="lazy"
+                class="media-img ratio-card"
+              />
+            </div>
+            <div class="safari-body">
+              <div class="safari-meta">
+                <span>Signature Expedition</span>
+                <span>Approx. 3.5 – 5 hrs</span>
+              </div>
+              <h3>Maasai Mara Aerial Expedition</h3>
+              <p>Witness the sweeping golden plains, meandering Mara River, and vast wildlife herds from a quiet bird’s-eye vantage point with private bush landings at exclusive conservancies.</p>
+              <div class="safari-footer">
+                <span class="safari-route">Wilson • Loita Plains • Mara</span>
+                <button type="button" class="btn btn-outline" onclick="selectService('Maasai Mara Aerial Expedition')">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Safari 4 -->
+          <article class="safari-card reveal">
+            <div class="safari-media">
+              <img
+                src="images/samburu.jpg"
+                alt="Samburu and Northern Frontier aerial view"
+                loading="lazy"
+                class="media-img ratio-card"
+              />
+            </div>
+            <div class="safari-body">
+              <div class="safari-meta">
+                <span>Remote Wilderness</span>
+                <span>Full Day / Multi-Day</span>
+              </div>
+              <h3>Samburu & Northern Frontier</h3>
+              <p>Venture north into Kenya’s untamed frontier—flying over the dramatic Mathews Range, painted desert dunes, and the turquoise waters of Lake Turkana far beyond any road.</p>
+              <div class="safari-footer">
+                <span class="safari-route">Samburu • Suguta • Lake Turkana</span>
+                <button type="button" class="btn btn-outline" onclick="selectService('Samburu & Northern Frontier Safari')">Inquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. Private Charters & Transfers
+         ====================================================================== -->
+    <section class="section section-dark" id="charters">
+      <div class="container charters-grid">
+        <div class="reveal">
+          <span class="eyebrow">Executive & Utility Aviation</span>
+          <h2 class="section-title">Private Charters & Direct Transfers</h2>
+          <p class="section-subtitle">
+            Skip long road transfers and commercial queues. Our charter desk arranges discreet, point-to-point flights tailored to business leaders, families, filmmakers, and lodges.
+          </p>
+
+          <div class="charter-list">
+            <div class="charter-item">
+              <h4>Point-to-Point Lodge Transfers</h4>
+              <p>Direct connections from Jomo Kenyatta International (JKIA) or Wilson Airport straight to private helipads at luxury camps and coastal villas.</p>
+            </div>
+            <div class="charter-item">
+              <h4>Corporate & VIP Charters</h4>
+              <p>Confidential, time-saving transport for site inspections, diplomatic visits, and multi-stop business itineraries across Kenya and the region.</p>
+            </div>
+            <div class="charter-item">
+              <h4>Aerial Photography & Filming</h4>
+              <p>Smooth, doors-off capable platforms piloted by crews experienced in wildlife documentaries, commercial shoots, and conservation surveys.</p>
+            </div>
+            <div class="charter-item">
+              <h4>Emergency Medevac Support</h4>
+              <p>Rapid-response medical evacuation coordination from remote wilderness areas directly to accredited hospital facilities in Nairobi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <img
+            src="images/charter.jpg"
+            alt="Private helicopter landed at a luxury bush camp"
+            loading="lazy"
+            class="media-img ratio-wide"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Quality Services
+         ====================================================================== -->
+    <section class="section" id="quality">
+      <div class="container">
+        <div class="quality-header reveal">
+          <div>
+            <span class="eyebrow">What We Offer</span>
+            <h2 class="section-title" style="margin-bottom: 0;">Quality Services</h2>
+          </div>
+          <a href="#contact" class="btn btn-outline">View All →</a>
+        </div>
+
+        <div class="quality-grid">
+          <!-- 1. Private Charters -->
+          <article class="quality-card reveal">
+            <img src="images/service-private-charters.jpg" alt="Private Charters" loading="lazy" />
+            <div class="quality-body">
+              <h3>Private Charters</h3>
+              <p>Incredible helicopters, first-class tours, experienced pilots, and top customer service are all available with Proflight Helicopters Safari. Our private charter service offers flexibility for traveling to remote, crowded, or hard-to-reach destinations.</p>
+              <button type="button" class="quality-link" onclick="selectService('Corporate / VIP Charter')">Inquire →</button>
+            </div>
+          </article>
+
+          <!-- 2. Events -->
+          <article class="quality-card reveal">
+            <img src="images/service-events.jpg" alt="Events" loading="lazy" />
+            <div class="quality-body">
+              <h3>Events</h3>
+              <p>Helicopters are ideal for short flights of less than 300 km and for escaping to remote destinations with no airport nearby—perfect for political rallies, sports events, weddings, social gatherings, and private VIP meetings.</p>
+              <button type="button" class="quality-link" onclick="selectService('Events Helicopter Charter')">Inquire →</button>
+            </div>
+          </article>
+
+          <!-- 3. Aerial Filming -->
+          <article class="quality-card reveal">
+            <img src="images/service-aerial-filming.jpg" alt="Aerial Filming" loading="lazy" />
+            <div class="quality-body">
+              <h3>Aerial Filming</h3>
+              <p>Take your filming to a new level of creativity, innovation, and professionalism with our versatile helicopters. Our pilots' knowledge and capability help you achieve quality aerial filming, photography, and survey shots.</p>
+              <button type="button" class="quality-link" onclick="selectService('Aerial Photography / Filming')">Inquire →</button>
+            </div>
+          </article>
+
+          <!-- 4. Emergency Rescue -->
+          <article class="quality-card reveal">
+            <img src="images/service-emergency-rescue.jpg" alt="Emergency Rescue" loading="lazy" />
+            <div class="quality-body">
+              <h3>Emergency Rescue</h3>
+              <p>By extending a rescuer below the aircraft and allowing the helicopter to remain clear of obstacles while a rescue is performed, a pilot can insert or extract rescuers and subjects in most types of terrain (slope angle, obstacles, and hazards permitting).</p>
+              <button type="button" class="quality-link" onclick="selectService('Emergency Medevac Inquiry')">Inquire →</button>
+            </div>
+          </article>
+
+          <!-- 5. Executive Charter -->
+          <article class="quality-card reveal">
+            <img src="images/service-executive-charter.jpg" alt="Executive Charter" loading="lazy" />
+            <div class="quality-body">
+              <h3>Executive Charter</h3>
+              <p>With traffic congestion common in major cities, save valuable time with Proflight Helicopters Safari. We transport you above vehicles and offer quick travel to your location and back to the airport for your departure.</p>
+              <button type="button" class="quality-link" onclick="selectService('Corporate / VIP Charter')">Inquire →</button>
+            </div>
+          </article>
+
+          <!-- 6. Chopper Safaris -->
+          <article class="quality-card reveal">
+            <img src="images/service-chopper-safaris.jpg" alt="Chopper Safaris" loading="lazy" />
+            <div class="quality-body">
+              <h3>Chopper Safaris</h3>
+              <p>See East Africa’s immense wilderness from above in a completely different way. Get instant access to far-off places, fly over wildlife, or land next to a turquoise pool for a cooling dip.</p>
+              <button type="button" class="quality-link" onclick="selectService('Maasai Mara Aerial Expedition')">Inquire →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. Our Fleet
+         ====================================================================== -->
+    <section class="section section-sand" id="fleet">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow">Aircraft</span>
+          <h2 class="section-title">Our Helicopter Fleet</h2>
+          <p class="section-subtitle">
+            Purpose-built for high-altitude performance in the East African heat, offering panoramic visibility, quiet cabins, and reliable luggage capacity.
+          </p>
+        </div>
+
+        <div class="fleet-grid">
+          <!-- Aircraft 1 -->
+          <div class="fleet-card reveal">
+            <img
+              src="images/airbus-h125.jpg"
+              alt="Airbus H125 AS350 helicopter"
+              loading="lazy"
+              class="media-img ratio-fleet"
+            />
+            <div class="fleet-info">
+              <h3>Airbus H125 / AS350</h3>
+              <p>Renowned globally as the benchmark for mountain and safari flying, featuring expansive unobstructed windows and exceptional high-altitude lift.</p>
+              <div class="specs-row">
+                <div class="spec-item">
+                  <span>Capacity</span>
+                  <strong>Up to 5 Pax</strong>
+                </div>
+                <div class="spec-item">
+                  <span>Cruise Speed</span>
+                  <strong>135 kts</strong>
+                </div>
+                <div class="spec-item">
+                  <span>Range</span>
+                  <strong>630 km</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline" onclick="selectService('Charter Inquiry: Airbus H125')">Charter This Aircraft</button>
+            </div>
+          </div>
+
+          <!-- Aircraft 2 -->
+          <div class="fleet-card reveal">
+            <img
+              src="images/bell-407.jpg"
+              alt="Bell 407 helicopter"
+              loading="lazy"
+              class="media-img ratio-fleet"
+            />
+            <div class="fleet-info">
+              <h3>Bell 407</h3>
+              <p>Combining refined club-style seating with smooth four-blade speed, the Bell 407 is ideal for VIP transfers, families, and long-range safaris.</p>
+              <div class="specs-row">
+                <div class="spec-item">
+                  <span>Capacity</span>
+                  <strong>Up to 6 Pax</strong>
+                </div>
+                <div class="spec-item">
+                  <span>Cruise Speed</span>
+                  <strong>140 kts</strong>
+                </div>
+                <div class="spec-item">
+                  <span>Range</span>
+                  <strong>610 km</strong>
+                </div>
+              </div>
+              <button type="button" class="btn btn-outline" onclick="selectService('Charter Inquiry: Bell 407')">Charter This Aircraft</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. Booking / Inquiry Form & Contact Section
+         ====================================================================== -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Reservations & Dispatch</span>
+          <h2 class="section-title">Begin Your Journey</h2>
+          <p class="section-subtitle">
+            Share your preferred dates, passenger count, and destinations. Submitting the form opens WhatsApp with your flight details ready to send to our dispatch team.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-block">
+              <div class="contact-block-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h4>Operations Base</h4>
+                <p>Wilson Airport, Lang'ata Road<br />Nairobi, Kenya</p>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <div class="contact-block-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Email Reservations</h4>
+                <p><a href="mailto:proflighthellis@mail.com" class="contact-link">proflighthellis@mail.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <div class="contact-block-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Direct Phone & Dispatch</h4>
+                <p><a href="tel:+254135468630" class="contact-link">+254 135468630</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Amina Otieno" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="+254 700 000 000" required />
+              </div>
+
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date</label>
+                <input type="date" id="preferredDate" name="preferredDate" />
+              </div>
+
+              <div class="form-group full">
+                <label for="serviceType">Safari / Service Type</label>
+                <select id="serviceType" name="serviceType">
+                  <option value="Great Rift Valley & Lakes Safari">Great Rift Valley & Lakes Safari</option>
+                  <option value="Mount Kenya Scenic Safari">Mount Kenya Scenic Safari</option>
+                  <option value="Maasai Mara Aerial Expedition">Maasai Mara Aerial Expedition</option>
+                  <option value="Samburu & Northern Frontier Safari">Samburu & Northern Frontier Safari</option>
+                  <option value="Private Lodge Transfer">Private Lodge Transfer</option>
+                  <option value="Corporate / VIP Charter">Corporate / VIP Charter</option>
+                  <option value="Events Helicopter Charter">Events Helicopter Charter</option>
+                  <option value="Aerial Photography / Filming">Aerial Photography / Filming</option>
+                  <option value="Emergency Medevac Inquiry">Emergency Medevac Inquiry</option>
+                  <option value="Charter Inquiry: Airbus H125">Charter Inquiry: Airbus H125</option>
+                  <option value="Charter Inquiry: Bell 407">Charter Inquiry: Bell 407</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="message">Itinerary Notes / Passenger Count</label>
+                <textarea id="message" name="message" placeholder="Tell us your departure point, number of passengers, and any special requests..."></textarea>
+              </div>
+
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry via WhatsApp</button>
+              </div>
+            </div>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite">
+              Opening WhatsApp with your flight inquiry details...
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       8. Minimal Footer
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="brand" style="color: var(--color-ivory);">
+          <span class="brand-icon" style="background-color: var(--color-obsidian-soft);" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12h20M12 2v6M7 6h10M10 18l-2 3M14 18l2 3M6 12c0 3.3 2.7 6 6 6s6-2.7 6-6"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            Proflight
+            <span>Helicopters Safari</span>
+          </span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#safaris">Safaris</a></li>
+          <li><a href="#charters">Charters</a></li>
+          <li><a href="#quality">Services</a></li>
+          <li><a href="#fleet">Fleet</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="footer-socials" aria-label="Social Media">
+          <a href="#" class="social-pill" aria-label="Instagram">IG</a>
+          <a href="https://www.facebook.com/profile.php?id=61597977809957" class="social-pill" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Proflight Helicopters Safari. All rights reserved.</p>
+        <p>Wilson Airport • Nairobi, Kenya</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/254135468630?text=Hello%20Proflight%20Helicopters%20Safari%2C%20I%20would%20like%20to%20inquire%20about%20a%20flight."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.004 3C8.832 3 3 8.832 3 16.004c0 2.295.6 4.535 1.74 6.508L3 29l6.654-1.744a12.96 12.96 0 0 0 6.35 1.652h.005C23.175 28.908 29 23.076 29 15.904 29 8.832 23.176 3 16.004 3zm0 23.71a10.74 10.74 0 0 1-5.475-1.5l-.393-.233-3.948 1.035 1.054-3.848-.256-.396a10.72 10.72 0 0 1-1.652-5.764C5.334 10.118 10.12 5.332 16.004 5.332c5.885 0 10.67 4.786 10.67 10.672 0 5.884-4.785 10.706-10.67 10.706zm5.854-8.01c-.32-.16-1.896-.935-2.19-1.042-.293-.107-.507-.16-.72.16-.214.32-.828 1.042-1.015 1.255-.187.214-.374.24-.694.08-.32-.16-1.352-.498-2.575-1.588-.952-.85-1.595-1.898-1.782-2.218-.187-.32-.02-.493.14-.652.144-.143.32-.374.48-.56.16-.187.214-.32.32-.534.107-.214.054-.4-.027-.56-.08-.16-.72-1.735-.987-2.376-.26-.624-.524-.54-.72-.55l-.614-.01c-.214 0-.56.08-.854.4-.293.32-1.12 1.095-1.12 2.67 0 1.576 1.147 3.098 1.307 3.312.16.214 2.257 3.446 5.468 4.832.764.33 1.36.527 1.825.675.767.244 1.465.21 2.016.127.615-.092 1.896-.775 2.163-1.523.267-.748.267-1.39.187-1.523-.08-.133-.293-.214-.614-.374z"/>
+    </svg>
+  </a>
+
+  <!-- ========================================================================
+       Minimal Vanilla JavaScript (Instant Execution, Zero Dependencies)
+       ======================================================================== -->
+  <script>
+    const WHATSAPP_NUMBER = '254135468630';
+
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Navbar subtle shadow on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Hero video pause/play toggle
+    const heroVideo = document.getElementById('heroVideo');
+    const videoToggle = document.getElementById('videoToggle');
+    if (heroVideo && videoToggle) {
+      videoToggle.addEventListener('click', () => {
+        if (heroVideo.paused) {
+          heroVideo.play();
+          videoToggle.textContent = 'Pause Video';
+          videoToggle.setAttribute('aria-pressed', 'false');
+        } else {
+          heroVideo.pause();
+          videoToggle.textContent = 'Play Video';
+          videoToggle.setAttribute('aria-pressed', 'true');
+        }
+      });
+    }
+
+    // Pre-fill booking form service dropdown and smoothly scroll to contact
+    function selectService(serviceName) {
+      const select = document.getElementById('serviceType');
+      if (select) {
+        select.value = serviceName;
+      }
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        document.getElementById('fullName').focus({ preventScroll: true });
+      }, 500);
+    }
+
+    // Form submission redirects to WhatsApp with a pre-filled message
+    const bookingForm = document.getElementById('bookingForm');
+    const formStatus = document.getElementById('formStatus');
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!bookingForm.checkValidity()) {
+        bookingForm.reportValidity();
+        return;
+      }
+
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const preferredDate = document.getElementById('preferredDate').value || 'Flexible';
+      const service = document.getElementById('serviceType').value;
+      const notes = document.getElementById('message').value.trim() || 'None';
+
+      const whatsappMessage =
+        `Hello Proflight Helicopters Safari,\n\n` +
+        `I would like to make a flight inquiry:\n` +
+        `• Name: ${name}\n` +
+        `• Email: ${email}\n` +
+        `• Phone: ${phone}\n` +
+        `• Preferred Date: ${preferredDate}\n` +
+        `• Service: ${service}\n` +
+        `• Notes: ${notes}`;
+
+      const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
+
+      formStatus.textContent = `Thank you, ${name}. Opening WhatsApp with your "${service}" inquiry...`;
+      formStatus.classList.add('visible');
+
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      bookingForm.reset();
+    });
+
+    // Subtle fade-in reveal using IntersectionObserver
+    const revealElements = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealElements.forEach(el => observer.observe(el));
+    } else {
+      revealElements.forEach(el => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
